@@ -1,0 +1,78 @@
+body {
+    align-items: center;
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    background-color: #303030;
+    margin: 0;
+    padding: 0;
+    border-color: rgb(175, 142, 80);
+}
+/* Mobile phones */
+@media (max-width: 600px) {
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        width: 92%;
+    }
+
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    img {
+        border-radius: 12px;
+    }
+
+    body {
+        padding: 10px;
+    }
+}
